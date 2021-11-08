@@ -6,5 +6,6 @@ Ergebnis der Umfrage vom 8.11.2021: 92 % JA
 3.	Der Slogan „Wo Profs nicht nur deinen Namen kennen“ wird der Realität nicht gerecht. 
 4.	Die Erreichbarkeit der Professoren ist unzureichend. 
 5.	Studierende möchten kleine Fragen lieber persönlich klären als mit einer E-Mail. 
-
+6.      Dozenten haben die Bereitschaft die Dozentenampel zu pflegen
+7.      Studierende favorisieren eine Onlineübersicht gegenüber einer physischen Anzeige
 
