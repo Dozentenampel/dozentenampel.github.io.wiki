@@ -9,3 +9,4 @@ Ergebnis der Umfrage vom 8.11.2021: 92 % JA
 6.	Dozenten haben die Bereitschaft die Dozentenampel zu pflegen
 7.	Studierende favorisieren eine Onlineübersicht gegenüber einer physischen Anzeige _Ergebnis der Umfrage vom 13.11.21: 0% bevorzugen physische Anzeige, 50% über Webseite, 50% über beides gleichermaßen_
 
+Mögliche weitere Funktion: dem Dozenten zeigen, dass jemand einen kontaktieren möchte
