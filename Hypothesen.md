@@ -7,6 +7,8 @@ Ergebnis der Umfrage vom 8.11.2021: 92 % JA
 4.	Die Erreichbarkeit der Professoren ist unzureichend. _Ergebnis der Umfrage vom 13.11.21: 53% Ja_
 5.	Studierende möchten kleine Fragen lieber persönlich klären als mit einer E-Mail. _Ergebnis der Umfrage vom 13.11.21: 50% Keine Präferenz zwischen persönlich und per E-Mail_
 6.	Dozenten haben die Bereitschaft die Dozentenampel zu pflegen
+Ergebnis der Umfrage vom 15.11.2021: 
+75 % der Dozenten bzw. Lehrkräfte sind bereit einen Onlinekalender zu pflegen. ABER: Der Aufwand sollte so gering wie möglich gehalten werden. Als Denkanstoß wurde die Nutzung der bereits vorliegenden Daten der Stundenplanung gegeben, die Auskunft über die Zeiten und Räume der Anwesendheit der Lehrkräfte gibt. Diese könnten eingebunden werden, ohne dass die Dozenten einen Mehraufwand erfahren. 
 7.	Studierende favorisieren eine Onlineübersicht gegenüber einer physischen Anzeige _Ergebnis der Umfrage vom 13.11.21: 0% bevorzugen physische Anzeige, 50% über Webseite, 50% über beides gleichermaßen_
 
 Mögliche weitere Funktion: dem Dozenten zeigen, dass jemand einen kontaktieren möchte
