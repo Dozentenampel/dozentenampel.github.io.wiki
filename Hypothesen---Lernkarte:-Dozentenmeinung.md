@@ -1,5 +1,5 @@
 1. Wir glaubten, dass
-
+- 
 
 2. Wir beobachteten
 
